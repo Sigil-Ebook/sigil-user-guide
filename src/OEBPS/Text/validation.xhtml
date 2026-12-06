@@ -23,14 +23,14 @@
 
   <p>But the best way to use EpubCheck with Sigil is to download the latest version of the <a href="https://www.mobileread.com/forums/showpost.php?p=2950625">EpubCheck plugin</a> and <a href="manage_plugins.xhtml">install it</a>.</p>
 
-  <p>Development of Epubcheck is done at <a href="https://github.com/w3c/epubcheck">https://github.com/w3c/epubcheck</a>.
+  <p>Development of EpubCheck is done at <a href="https://github.com/w3c/epubcheck">https://github.com/w3c/epubcheck</a>.
   </p>
  
   <p>EpubCheck uses java on your machine and the latest version of the epubcheck.jar to verify your EPUB meets the EPUB specification.</p>
 
-  <p>When EpubCheck installed and used as a plugin, it will return errors and warnings in the Validation window making it easier for the user to navigate to and fix any errors.</p>
+  <p>When EpubCheck is installed and used as a plugin, it will return errors and warnings in the Validation window, making it easier for the user to navigate to and fix any errors.</p>
 
-  <p>To run epubcheck select Plugins &gt; Validation &gt; epubcheck.</p>
+  <p>To run EpubCheck select Plugins &gt; Validation &gt; EpubCheck.</p>
 
   <p>Once you have run EpubCheck to produce a report, look at each of the issues listed and then edit your document to correct them.</p>
 
@@ -54,7 +54,7 @@
     <li><span class="example">This resource is present in the OPF &lt;manifest&gt;, but it's not reachable (it's unused).</span> 
 
     <ul>
-      <li>This warning means you have included the listed file in your EPUB, but you have not used it anywhere in your book. If you intended to use it, you should link to it, otherwise you can delete the file. Try to search all your files or <span class="example">toc.ncx</span> for the filename – you should leave off the pathname when searching, e.g. if the error is in <span class="example">Text/Chapter1.html</span> then just search for <span class="example">Chapter1.html</span></li>
+      <li>This warning means you have included the listed file in your EPUB, but you have not used it anywhere in your book. If you intended to use it, you should link to it, otherwise you can delete the file. Try to search all your files or <span class="example">toc.ncx</span> for the filename – you should leave off the pathname when searching, e.g. if the error is in <span class="example">Text/Chapter1.html</span> then just search for <span class="example">Chapter1.html</span>.</li>
     </ul></li>
 
     <li><span class="example">This OPS document is reachable but not present in the OPF &lt;manifest or spine&gt;. "Reachable" means that a reference of some kind that points to this resource exists in the EPUB.</span> 
@@ -78,7 +78,7 @@
     <li><span class="example">no declaration found for element 'INVALIDELEMENT'</span> 
 
     <ul>
-      <li>This error means you have an HTML tag named INVALIDELEMENT that has not been defined. Typically this is simply because it is invalid and is old HTML syntax that need updating. You need to search for INVALIDELEMENT in all HTML files and remove, correct, or replace these with valid HTML.</li>
+      <li>This error means you have an HTML tag named INVALIDELEMENT that has not been defined. Typically this is simply because it is invalid and is old HTML syntax that needs updating. You need to search for INVALIDELEMENT in all HTML files and remove, correct, or replace these with valid HTML.</li>
     </ul></li>
 
     <li><span class="example">element 'INVALIDELEMENT' is not allowed for content model '(p|d|h2|h3|h4|h5|h6|div|ul|ol|...'</span> 

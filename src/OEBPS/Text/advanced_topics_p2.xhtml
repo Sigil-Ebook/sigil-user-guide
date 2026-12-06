@@ -26,13 +26,13 @@
     <li><p>etc. ...</p></li>
   </ol>
 
-<p>For many of these cases, Sigil Python plugins exists to help but creating your own Sigil Python plugin requires some skill in Python and time to understand the the plugin API and produce and test your plugin.</p>
+<p>For many of these cases, Sigil Python plugins exists to help, but creating your own Sigil Python plugin requires some skill in Python and time to understand the plugin API and produce and test your plugin.</p>
 
 <p>For the simpler cases, Regex search with Python Function Replace will prove useful and faster to develop and deploy.  And python replacement functions can be easily shared with others - even users who do not know how to program in python -  making them a useful tool for everyone.</p>
 
 <p>Creating your own Python Functions Replacement functions does require advanced regular expression (regex) search and replace knowledge as well as some ability to code in Python. </p>
 
-<p>The following python code block shows an empty Python Function Replace function that does nothing (ie. it returns the exact same thing as what was matched):</p>
+<p>The following python code block shows an empty Python Function Replace function that does nothing (i.e. it returns the exact same thing as what was matched):</p>
 
 <pre><code>
 def replace (match, number, file_name, metadata, data) :
@@ -59,7 +59,7 @@ data:        a python dict object used to store any data across matches
 
 <p>The Find is: <code>&lt;h1[^&gt;]*&gt;</code>.</p>
 <p>The mode is: <code>Regex</code>.</p>
-<p>The Target is: <code>All HTML Files</code> or <code>Selected HTML Files</code> (depending on if you only want your function to work on actual chapters or all html files).</p>
+<p>The Target is: <code>All HTML Files</code> or <code>Selected HTML Files</code> (depending on whether you only want your function to work on actual chapters or all html files).</p>
 
   <div class="image">
     <img alt="Python Function Replace code editor showing the pthon code." src="../Images/add_ids_to_first_h1.png"/>
@@ -106,7 +106,7 @@ def replace_debug_log(message):
 </code>
 </pre>
 
-<p>There is a built in Python Function Replace editor (with syntax highlighting) that can be invoked easily from the Find and Replace window using the <img style="height: 1em;;" src="../Images/function.svg" alt="svg image of the a stylized 'F' icon that invokes the Python Funmction Replace code editor."/>
+<p>There is a built-in Python Function Replace editor (with syntax highlighting) that can be invoked easily from the Find and Replace window using the <img style="height: 1em;;" src="../Images/function.svg" alt="svg image of the a stylized 'F' icon that invokes the Python Funmction Replace code editor."/>
 icon on the left side of the Find and Replace window.</p>
 
   <div class="image">
@@ -126,7 +126,7 @@ icon on the left side of the Find and Replace window.</p>
  <p>or use the New button to create your own Python replacement function.  The Python Function editor autosaves.  When you are ready to use the function you created you can select the Use button to fill in the Replace field in the normal Find and Replace window.
 </p>
 
-<p>You invoke your search and replace function just like you do any other regular expression search and replace.  First specify the <code>Find</code> field, setting the <code>Replace</code> field to point to your Function Replacement routine, specify the search mode as <code>Regex</code>, selecting a target <code>All HTML Files</code> and opening the first file and place the cursor at the top then use the <code>Replace-All</code> button.  For this particular example ebook, it added a id with heading_1, heading_2, etc counting only the first h1 in every xhtml file.</p>
+<p>You invoke your search and replace function just like you do any other regular expression search and replace.  First specify the <code>Find</code> field, set the <code>Replace</code> field to point to your Function Replacement routine, specify the search mode as <code>Regex</code>, select a target <code>All HTML Files</code> and open the first file and place the cursor at the top then use the <code>Replace-All</code> button.  For this particular example ebook, it added an id with heading_1, heading_2, etc counting only the first h1 in every xhtml file.</p>
 
   <div>
     <img style="height: 150px;" alt="Image showing the new heading_1 id has been added." src="../Images/heading_1.png"/>
@@ -138,7 +138,7 @@ icon on the left side of the Find and Replace window.</p>
 
 <p>and so on for the first h1 tag in every file.</p>
 
-<p>For those users who understand Regular Expressions but not Python, these pre-built Python Function Replace routines you may be of interest. </p>
+<p>For those users who understand Regular Expressions but not Python, these pre-built Python Function Replace routines may be of interest:</p>
 
 <dl>
 <dt>replace_uppercase</dt>

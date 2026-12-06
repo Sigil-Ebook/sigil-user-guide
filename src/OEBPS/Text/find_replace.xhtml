@@ -32,7 +32,7 @@
 
   <h3 class="sigil_not_in_toc" id="find_actions">Action Buttons</h3>
 
-  <p>The buttons on the right are used to run your search commands: Find , Restart, Replace, Replace/Find, Replace All, and Count All.</p>
+  <p>The buttons on the right are used to run your search commands: Find, Restart, Replace, Replace/Find, Replace All, and Count All.</p>
 
   <h4 class="sigil_not_in_toc">Find ( <img width="24" alt="find button" src="../Images/find.svg"/> )</h4>
 
@@ -109,7 +109,7 @@
   <p>Replaces all text matching your search term with your replace term, according to your settings. This is done all at once automatically.</p>
   
     <div class="tip">
-    <p class="tiptext">You cannot undo a Replace All – save first! Or create a <a href="checkpoints.xhtml">Checkpoint</a></p>
+    <p class="tiptext">You cannot undo a Replace All – save first! Or create a <a href="checkpoints.xhtml">Checkpoint</a>.</p>
   </div>
 
 	 <p>To replace all:</p>
@@ -125,9 +125,9 @@
   <p>Replace All always replaces from the start of a file.</p>
 
   <div class="tip">
-    <p class="tiptext">To avoid unpleasant surprises, test your find and replace string using Count All to see if the number of matches is in the expected range. You can also tests with a simple Replace a few times.</p>
+    <p class="tiptext">To avoid unpleasant surprises, test your find and replace string using Count All to see if the number of matches is in the expected range. You can also test with a simple Replace a few times.</p>
 
-<p class="tiptext"> Starting with Sigil-1.9.10 you can use the Dry-Run Replace All tool to safely see all of the potential replacements in one table before actually performing any replacements.</p>
+<p class="tiptext"> Starting with Sigil 1.9.10 you can use the Dry-Run Replace All tool to safely see all of the potential replacements in one table before actually performing any replacements.</p>
 
     <p class="tiptext">Save your book or create a Checkpoint before a Replace All and check it for issues afterward.  </p>
 
@@ -177,7 +177,7 @@
 
 <p>If the user sees a match that is unwanted – i.e. they do not want that replacement to be made, they can select that match's row in the table and use the delete key or select delete on the pop-up menu to remove it.  When all unwanted matches have been found and deleted, the user can then use the "Apply Changes" button to have just the changes remaining in the table made.</p>
 
-<p>Filter Replacements allows the user to more safely use Replace All by lowering the risk or undesirable replacements.</p>
+<p>Filter Replacements allows the user to more safely use Replace All by lowering the risk of undesirable replacements.</p>
   
 	 <p>To create a Filter Replacements Table:</p>
 
@@ -248,18 +248,18 @@
   		<li><p><span class="listheading">OPF File:</span> Search only the OPF file.</p>
   			  <p>Special care must be used when using Replace in the OPF file as it is effectively the heart of the epub and controls pretty much everything. The importance of Checkpoints or saving the file first can not be overstated.</p></li>
 
-  		<li><p><span class="listheading">NCX File:</span> Search only the NCX file in EPUB2 and EPUB3 if one exists </p></li>
+  		<li><p><span class="listheading">NCX File:</span> Search only the NCX file in EPUB2 and EPUB3 if one exists.</p></li>
 
   		<li><p><span class="listheading">Marked Text:</span> This is a special option that is only shown when you mark text. To restrict your search to a portion of text, first select some text in Code View, then go to menu item <span class="menuitem">Search=&gt;Mark Selected Text</span> or use right-click context menu <span class="menuitem">Mark Selected Text</span>.</p>
 
 		  <p>Text can be unmarked by using the menu item again without a selection. Text will also be unmarked if you use Undo, type any text, or change tabs. If you just use Replace or Replace All, the marked text will remain marked, but it will be revised according to your replacement.</p></li>
 
 
-      <li><p><span class="listheading">Selected SVG files</span>: Search only in the set of SVG image files currently selected in the Book Browser.</p></li>
+      <li><p><span class="listheading">Selected SVG files:</span> Search only in the set of SVG image files currently selected in the Book Browser.</p></li>
 
-      <li><p><span class="listheading">Selected Javascript files</span>: Search only in the set of javascript files currently selected in the Book Browser.</p></li>
+      <li><p><span class="listheading">Selected Javascript files:</span> Search only in the set of javascript files currently selected in the Book Browser.</p></li>
 
-      <li><span class="listheading">Selected Misc XML files</span>: Search only in the set of XML files currently selected inside the Misc folder in the Book Browser. Currently this includes pure XML files with any of the following media types:
+      <li><span class="listheading">Selected Misc XML files:</span> Search only in the set of XML files currently selected inside the Misc folder in the Book Browser. Currently this includes pure XML files with any of the following media types:
       <ul>
         <li>application/ttml+xml</li>
         <li>application/smil+xml</li>
@@ -303,7 +303,7 @@
 
 		<li><p><span class="listheading">Auto-Tokenise:</span> When using <span class="shortcut">Ctrl-F</span> (on Mac: <span class="shortcut">Cmd-F</span>) on selected text to copy it into the Find box, this will convert spaces to \s and escape certain characters so they are suitable for regex.</p></li>
 
-       <li><p><span class="listheading">Unicode Property</span>: Tells search that you want to treat all regex character placeholders with their unicode property equivalents. See Regex documentation for the flag: (*UCP)</p></li>
+       <li><p><span class="listheading">Unicode Property:</span> Tells search that you want to treat all regex character placeholders with their unicode property equivalents. See Regex documentation for the flag: (*UCP).</p></li>
 
    </ul>
 
@@ -312,11 +312,11 @@
    <ul>		
 		<li><p><span class="listheading">Wrap:</span> When enabled in Current File mode, if your search reaches the end of the file, it will automatically wrap around to the beginning of the file to continue the search (or the reverse if searching Up). When disabled, searches will stop at the end of the file (or the beginning if searching Up).</p>
 
-  			<p>When searching in a mode that uses multiple files, when your search reaches the last file (in the order listed in the Book Browser), you will need to use the <span class="buttonbox">Restart</span> button otherwise the search will stop. <b>Wrap</b> does not apply when searching multiple files.</p></li>
+  			<p>When searching in a mode that uses multiple files, when your search reaches the last file (in the order listed in the Book Browser), you will need to use the <span class="buttonbox">Restart</span> button, otherwise the search will stop. <b>Wrap</b> does not apply when searching multiple files.</p></li>
 
 		<li><p><span class="listheading">Text:</span> When enabled in any mode, if searching XHTML files, it will match only text outside of &lt; XHTML tags &gt;. This option has no effect when not searching in XHTML files.</p>
 
-           <p>This is can be useful when doing find and replace on words that can incidentally be valid XHTML attributes, attribute values, or tag names that you no want to replace.</p>
+           <p>This is can be useful when doing find and replace on words that can incidentally be valid XHTML attributes, attribute values, or tag names that you do not want to replace.</p>
        </li>
 
 	</ul>
@@ -333,7 +333,7 @@
 
     <li><p><span class="listheading">Tokenise Selection:</span> Convert spaces to \s and escape certain characters.</p></li>
 
-    <li><p><span class="listheading">Clear Find Replace History:</span> Clears out the all recent history or previous Find and Replace values.</p></li>
+    <li><p><span class="listheading">Clear Find Replace History:</span> Clears out all recent history of previous Find and Replace values.</p></li>
   </ul>
 
 
@@ -341,8 +341,8 @@
 
   As some characters are hard for many keyboards to produce easily, Find and Replace now supports using hex escape codes to allow the user to specify a character by its 4-digit hexadecimal numeric code.
 
-  <p>The format is \x{hhhh} where each "h" represents the a single hexadecimal value – 0 to 9 and A to F.</p>
+  <p>The format is \x{hhhh} where each "h" represents a single hexadecimal value – 0 to 9 and A to F.</p>
 
-  <p>For example: to replace all non-breaking space (nbsp) characters which have a character code 160 you could use: \x{00A0} to represent that character.</p>
+  <p>For example, to replace all non-breaking space (nbsp) characters which have a character code 160, you could use: \x{00A0} to represent that character.</p>
 </body>
 </html>

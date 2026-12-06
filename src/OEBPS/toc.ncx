@@ -160,7 +160,7 @@
       </navPoint>
       <navPoint id="navPoint26">
         <navLabel>
-          <text>ReGex Rename</text>
+          <text>RegEx Rename</text>
         </navLabel>
         <content src="Text/book_browser.xhtml#sigil_toc_id_20" />
       </navPoint>

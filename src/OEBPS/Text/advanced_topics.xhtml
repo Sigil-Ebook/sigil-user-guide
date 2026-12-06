@@ -13,11 +13,11 @@
   <h2 id="atenv">Using Sigil's Environment Variables</h2>
 
 
-  <p>Some rarely needed settings in Sigil are controlled by "Environment Variables". An environment variable is a user-definable value that can affect the way running processes will behave on a computer.  See <a href="https://en.wikipedia.org/wiki/Environment_variable">https://en.wikipedia.org/wiki/Environment_variable</a> for more information on setting and using environment variables on your computer. Starting with Sigil 2.6.2, we have tried to make the process of setting and changing Sigil's environment variables much easier. With that release or later you can now simply use any text editor you want (Notepad, BBedit, emacs, vi, kate, etc) and create a file called "env-vars.txt" inside your Sigil Preferences folder. Add each environment variable and its value, one per line, in the following format:</p>
+  <p>Some rarely needed settings in Sigil are controlled by "Environment Variables". An environment variable is a user-definable value that can affect the way running processes will behave on a computer.  See <a href="https://en.wikipedia.org/wiki/Environment_variable">https://en.wikipedia.org/wiki/Environment_variable</a> for more information on setting and using environment variables on your computer. Starting with Sigil 2.6.2, we have tried to make the process of setting and changing Sigil's environment variables much easier. With that release or later you can now simply use any text editor you want (Notepad, BBedit, emacs, vi, kate, etc.) and create a file called "env-vars.txt" inside your Sigil Preferences folder. Add each environment variable and its value, one per line, in the following format:</p>
 
   <p>ENVIRONMENT_VARIABLE_NAME=VALUE</p>
 
-  <p> where you replace ENVIRONMENT_VARIABLE_NAME with one of the environment variable names listed below and replace the VALUE with the what you want to set whether it is numeric or string or the value 1 for true.  No quotes are used.  For example:</p>
+  <p> where you replace ENVIRONMENT_VARIABLE_NAME with one of the environment variable names listed below and replace VALUE with the value you want to set whether it is numeric or string or the value 1 for true.  No quotes are used.  For example:</p>
 
   <p>SIGIL_DISABLE_VERSION_META=1</p>
 
@@ -27,7 +27,7 @@
 
   <p>Then save this file.  Please note Sigil will only read this file when it is first launched, so remember to close and exit out of Sigil before making any changes to your env-vars.txt file and restart Sigil after the change.</p>
 
-  <p>Sigil Uses the following Environment Variables:</p>
+  <p>Sigil uses the following Environment Variables:</p>
 
   <ul>
     <li><p><span class="listheading">SIGIL_DISABLE_VERSION_META</span> Set this environment variable to any value to prevent Sigil from adding the metadata that identifies Sigil as the producer of this epub.</p></li>
@@ -36,11 +36,11 @@
 
     <li><p><span class="listheading">SIGIL_FOCUS_HIGHLIGHT_COLOR</span> This allows the user to control the color used when Focus Highlight Rectangles are enabled.  Its value should be a standard css color value beginning with '#' followed by 6 hex digits.</p></li>
 
-    <li><p><span class="listheading">SIGIL_ALLOW_CODEVIEW_DROP</span> If this value is set, drag and drop editing inside CodeView is enabled.  Be warned that on some platforms, using drag and drop to edit inside CodeView can be unstable causing Sigil to crash. No support will be provided to people who decide to enable drag and drop as fixing these issues are outside our control (internal to Qt6).</p></li>
+    <li><p><span class="listheading">SIGIL_ALLOW_CODEVIEW_DROP</span> If this value is set, drag and drop editing inside CodeView is enabled.  Be warned that on some platforms, using drag and drop to edit inside CodeView can be unstable, causing Sigil to crash. No support will be provided to people who decide to enable drag and drop as fixing these issues are outside our control (internal to Qt6).</p></li>
 
-    <li><p><span class="listheading">SIGIL_DEBUG_LOGFILE</span> Setting this to the full path (including file name and extension) to a user-writeable location will cause Sigil to output any additional debug information to that log file.  Unset this environment after debugging is important as this file will continue to build up output eventually filling up user disk space and slowing down Sigil.</p></li>
+    <li><p><span class="listheading">SIGIL_DEBUG_LOGFILE</span> Setting this to the full path (including file name and extension) to a user-writeable location will cause Sigil to output any additional debug information to that log file.  Unset this environment after debugging is important as this file will continue to build up output, eventually filling up user disk space and slowing down Sigil.</p></li>
 
-<li><p><span class="listheading">SIGIL_FUNCTION_REPLACE_LOGFILE</span> Setting this to the full path (including file name and extension) to a user-writeable location will cause Sigil to output any Python Function Replace log messages to that log file.  Unset this environment after debugging is important as this file will continue to build up output eventually filling up user disk space and slowing down Sigil.</p></li>
+<li><p><span class="listheading">SIGIL_FUNCTION_REPLACE_LOGFILE</span> Setting this to the full path (including file name and extension) to a user-writeable location will cause Sigil to output any Python Function Replace log messages to that log file.  Unset this environment after debugging is important as this file will continue to build up output, eventually filling up user disk space and slowing down Sigil.</p></li>
 
   <li><p><span class="listheading">SIGIL_USE_FREETYPE_FONTENGINE</span> This environment variable is <b>Windows Only</b>. Setting this will tell Sigil to use the FreeType Font Engine.  This is useful on Windows for users who make heavy use of // Woff/woff2 fonts in their epub.  Current Qt version of the Windows Font Engine does not support these font types.</p></li>
 
@@ -54,17 +54,17 @@
 
    <li><p><span class="listheading">SIGIL_PREFS_DIR</span> You can set to override where Sigil's Preferences folder is located. Note, this is one environment variable that can not be set in your env-vars.txt file as this location must be known in advance for Sigil to even find that file.</p></li>
 
-   <li><p><span class="listheading">SIGIL_USE_COLORSCHEME_CHANGED</span> This environment Variable is <b>Linux Only</b>. Setting this tells Sigil that your Linux desktop works with Qt's built-in QStyleHints::colorSchemeChanged signal for detecting when your desktop theme changes from light to dark and visa-versa.</p></li>
+   <li><p><span class="listheading">SIGIL_USE_COLORSCHEME_CHANGED</span> This environment Variable is <b>Linux Only</b>. Setting this tells Sigil that your Linux desktop works with Qt's built-in QStyleHints::colorSchemeChanged signal for detecting when your desktop theme changes from light to dark and vice versa.</p></li>
 
    <li><p><span class="listheading">SIGIL_EXTRA_ROOT</span> This environment Variable is primarily <b>Linux Only</b>. Setting this tells Sigil where your share/sigil folder is located.</p></li>
 
     <li><p><span class="listheading">SIGIL_DICTIONARIES</span> This environment Variable is primarily <b>Linux Only</b>. Setting this tells Sigil where to locate the hunspell dictionaries installed on your system.</p></li>
 
-    <li><p><span class="listheading">SIGIL_NO_CUSTOM_DIRECTORY_ICONS</span> This environment variable is is useful if you make heavy use of networked drives with lots and lots of files.  It prevents the constant search for system level custom file icons and so it can greatly speed up the performance of non-native file dialogs, like "Add Existing...".</p></li>
+    <li><p><span class="listheading">SIGIL_NO_CUSTOM_DIRECTORY_ICONS</span> This environment variable is useful if you make heavy use of networked drives with lots and lots of files.  It prevents the constant search for system level custom file icons and so it can greatly speed up the performance of non-native file dialogs, like "Add Existing...".</p></li>
 
  <li><p><span class="listheading">SIGIL_FORCE_NATIVE_FILE_DIALOG</span> This environment variable forces Sigil to use the operating system's native file dialog.  Unfortunately, using native file dialogs has resulted in a number of crashing issues in recent versions of Qt.  Use at your own risk.</p></li>
 
- <li><p><span class="listheading">SIGIL_ONLY_USE_LANGCODES</span> The actual number of international language codes is huge which can make simply selecting often used languages painful.  This is especially true because most Sigil users have only a small number of languages they can actually work in. This environment variable can be set to contain a comma separated list of the language codes you would like Sigil to restrict itself to when asked to make a language selection for speed and convenience.</p></li>
+ <li><p><span class="listheading">SIGIL_ONLY_USE_LANGCODES</span> The actual number of international language codes is huge which can make simply selecting often used languages painful.  This is especially true because most Sigil users have only a small number of languages they can actually work in. This environment variable can be set to contain a comma-separated list of the language codes you would like Sigil to restrict itself to when asked to make a language selection for speed and convenience.</p></li>
   </ul>
 
   <div class="tip">
@@ -75,7 +75,7 @@
 
   <h2 id="attf">Using Sigil's Template Files</h2>
   
-  <p>Many users of Sigil develop their own versions of starting xhtml, and css files that they would much prefer using over what Sigil defaults to.  To address these concerns, Sigil has added the ability to load user defined starting xhtml, and css files.  To create these "templates" simply edit any blank xhtml or css page to your liking and then save it to your Sigil Preferences Location with one of these specific filenames.  When you are adding Blank HTML or Blank CSS files using Sigil's BookBrowser, sigil will use your templates instead.  To prevent their use simply rename or delete them.</p>
+  <p>Many users of Sigil develop their own versions of starting xhtml, and css files that they would much prefer using over what Sigil defaults to.  To address these concerns, Sigil has added the ability to load user defined starting xhtml, and css files.  To create these "templates" simply edit any blank xhtml or css page to your liking and then save it to your Sigil Preferences Location with one of these specific filenames.  When you are adding Blank HTML or Blank CSS files using Sigil's BookBrowser, Sigil will use your templates instead.  To prevent their use simply rename or delete them.</p>
 
   <ul>
      <li><p><span class="listheading">user-template2.xhtml</span> Epub2 specific xhtml file.</p></li>
@@ -88,7 +88,7 @@
 
 </ul>
 
-  <p>In a similar manner, many people prefer specific layouts for their cover images xhtml pages. To facilitate this Sigil allows the user to create a cover-template2.xhtml or cover-template3.xhtml file and store it in Sigil's Preferences Location.</p>
+  <p>In a similar manner, many people prefer specific layouts for their cover images xhtml pages. To facilitate this, Sigil allows the user to create a cover-template2.xhtml or cover-template3.xhtml file and store it in Sigil's Preferences Location.</p>
   <p>Sigil allows these cover templates to use a set of PLACEHOLDERS that Sigil will automatically fill in values for when creating the cover: </p>
     <ul>
         <li>SGC_IMAGE_FILENAME - the relative path to the chosen image.</li>
@@ -173,14 +173,14 @@
 </code></pre>
 
 
-  <p>In addition direct links to the PDF are possible and loading the links into a iframe is also possible but these approaches do not allow for fallbacks for older e-readers and should be avoided if at all possible.</p>
+  <p>In addition direct links to the PDF are possible and loading the links into an iframe is also possible but these approaches do not allow for fallbacks for older e-readers and should be avoided if at all possible.</p>
 
 <hr class="narrow"/>
 
   <h2 id="atqss">Customizing Sigil with Qt QSS</h2>
 
 
-  <p>Qt, the Graphical User Interface (GUI) library used by Sigil supports its own user css-like styles called QSS that allow the user to modify many aspects of Sigil to their preference.  Sigil when first launched will automatically load any QSS styles it finds in the QSS stylesheet named <b>qt_styles.qss</b> found in your Sigil Preferences Location folder.</p>
+  <p>Qt, the Graphical User Interface (GUI) library used by Sigil, supports its own user css-like styles called QSS that allow the user to modify many aspects of Sigil to their preference.  Sigil when first launched will automatically load any QSS styles it finds in the QSS stylesheet named <b>qt_styles.qss</b> found in your Sigil Preferences Location folder.</p>
 
   <p>Here are some simple examples of how you can use Qt's QSS styles to customize Sigil.</p>
 
@@ -271,7 +271,7 @@ QFrame QToolButton#count {
 }
 </code></pre>
 
-<p><b>Change the QDockWidget Close and UnDock Icon size.</b> (This will affect Preview, Table of Contents, BookBrowser, Clips, and Validation windows)</p>
+<p><b>Change the QDockWidget Close and UnDock Icon size.</b> (This will affect Preview, Table of Contents, BookBrowser, Clips, and Validation windows.)</p>
 <pre><code>QDockWidget::float-button, QDockWidget::close-button {
   icon-size: 16px;
 }

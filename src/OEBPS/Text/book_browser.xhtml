@@ -53,7 +53,7 @@
   <p>The virtual folders and the file types they contain are:</p>
 
   <ul>
-    <li><p><span class="listheading">Text:</span> The XHTML, HTML, and, HTM files that make up the text of the book.</p></li>
+    <li><p><span class="listheading">Text:</span> The XHTML, HTML, and HTM files that make up the text of the book.</p></li>
 
     <li><p><span class="listheading">Styles:</span> The CSS stylesheets that control the formatting of the book.</p></li>
 
@@ -67,7 +67,7 @@
 
     <li><p><span class="listheading">Misc:</span> Other files that are typically used by EPUB readers and are stored with the book. This includes things like javascript (JS) files, SMIL files, and other pure XML files.</p></li>
 
-    <li><p><span class="listheading">No virtual folder:</span> The NCX (.ncx) and OPF (.opf) files are not placed in a virtual folder. The NCX contains a an EPUB2 readable table of contents of the book (required for EPUB2, optional for EPUB3). The OPF contains a list of files in the book (manifest). It also holds the book metadata, and determines chapter display order (spine), and some semantic data. The OPF is basically the controlling document for the EPUB.</p></li>
+    <li><p><span class="listheading">No virtual folder:</span> The NCX (.ncx) and OPF (.opf) files are not placed in a virtual folder. The NCX contains an EPUB2 readable table of contents of the book (required for EPUB2, optional for EPUB3). The OPF contains a list of files in the book (manifest). It also holds the book metadata, and determines chapter display order (spine), and some semantic data. The OPF is basically the controlling document for the EPUB.</p></li>
   </ul>
 
 	<div class="tip">
@@ -76,7 +76,7 @@
 	
   <h3 class="sigil_not_in_toc" id="selecting_multiple_files">Selecting Multiple Files</h3>
 
-  <p>Select multiple consecutive files in a folder by clicking on the first file that you want, then hold down the <span class="shortcut">Shift</span> key while clicking on the last file. All files between and including the first and last clicked will be selected. To select (or add) non-consecutive files, hold down the <span class="shortcut">Ctrl</span> key (on Mac: <span class="shortcut">Cmd</span> key) while clicking individual files. You can also use right-click to call up the context menu and choose <span class="menuitem">Select All</span> to grab all of the files in a folder in one go. (Note: You can only select multiple items within the same folder (ie. of the same type).</p>
+  <p>Select multiple consecutive files in a folder by clicking on the first file that you want, then hold down the <span class="shortcut">Shift</span> key while clicking on the last file. All files between and including the first and last clicked will be selected. To select (or add) non-consecutive files, hold down the <span class="shortcut">Ctrl</span> key (on Mac: <span class="shortcut">Cmd</span> key) while clicking individual files. You can also use right-click to call up the context menu and choose <span class="menuitem">Select All</span> to grab all of the files in a folder in one go. (Note: You can only select multiple items within the same folder, i.e. of the same type.)</p>
   
   <p>Once you have selected your files, you can use the right-click context menu to perform actions on the selected files.</p>
 
@@ -91,7 +91,7 @@
     <p class="tiptext">You can also use the context menu to rename the files.</p>
   </div>
 
-  <p>Files in all other folders are automatically sorted alphabetically and cannot be rearranged. The order of their files does not affect how your book is displayed.</p>
+  <p>Files in all other folders are automatically sorted alphabetically and cannot be rearranged. The order of these files does not affect how your book is displayed.</p>
 
   <h3 class="sigil_not_in_toc" id="context_menu">Context Menus</h3>
 
@@ -125,7 +125,7 @@
     <img alt="Renaming Files in Book Browser." src="../Images/book-browser-rename-files.png"/>
   </div>
 
-  <p>Enter a new name for the first file, including a starting number at the end of the name. Sigil will rename each of your files sequentially using the name you provided and starting at the number you provided. A file will not be renamed if it would result in the book having duplicate file names. You can also rename the extension.</p>
+  <p>Enter a new name for the first file, including a starting number at the end of the name. Sigil will rename each of your files sequentially using the name you provided and starting at the number you provided. A file will not be renamed if this would result in the book having duplicate file names. You can also rename the extension.</p>
 
   <p>For example, if you start with the original names: <span class="example">Section0001.html, Section002.html, Section0003.html</span> … then:</p>
 
@@ -157,11 +157,11 @@
     <p class="tiptext">When you rename a file, any links pointing to the file in your EPUB will be automatically updated.</p>
   </div>
 
-  <h4 id="sigil_toc_id_20">ReGex Rename</h4>
+  <h4 id="sigil_toc_id_20">RegEx Rename</h4>
   
-  	<p>A more powerful renaming tool, ReGex Rename allows you to use regular expressions to find and replace text in filenames.</p>
+  	<p>A more powerful renaming tool, RegEx Rename allows you to use regular expressions to find and replace text in filenames.</p>
   	
-  	<p>Select the files you want to rename, right-click to choose <span class="menuitem">ReGex Rename</span>, and the RE File Renamer dialog box will appear. Input the regular expression you are searching for and the text you want to replace it with, then click <span class="buttonbox">OK</span>.</p>
+  	<p>Select the files you want to rename, right-click to choose <span class="menuitem">RegEx Rename</span>, and the RE File Renamer dialog box will appear. Input the regular expression you are searching for and the text you want to replace it with, then click <span class="buttonbox">OK</span>.</p>
   	  	
 	  <div class="image">
 		<img alt="Using Book Browsers Regular Expression Renamer." src="../Images/book-browser-regex-renamer.png"/>
@@ -202,7 +202,7 @@
 
   <h4 id="sigil_toc_id_23">Sort</h4>
 
-  <p>Sort the selected HTML files alpha-numerically. This means filenames containing numbers will be sorted in their expected numerical order, e.g. “1, 3, 2, 10” will be resorted as “1, 2, 3, 10” rather than “1, 10, 2, 3”.</p>
+  <p>Sort the selected HTML files alphanumerically. This means filenames containing numbers will be sorted in their expected numerical order, e.g. “1, 3, 2, 10” will be resorted as “1, 2, 3, 10” rather than “1, 10, 2, 3”.</p>
 
   <h4 id="sigil_toc_id_24">Link Stylesheets</h4>
 
@@ -220,7 +220,7 @@
 
   <h4 id="sigil_toc_id_33">Link Javascripts</h4>
 
-  <p>Link existing javascript files to the selected HTML files (EPUB3 Only). Choose the javascript files from the dialog window. Only javascripts marked with a checkmark will be linked; unchecked javascript files will be unlinked.</p>
+  <p>Link existing javascript files to the selected HTML files (EPUB3 only). Choose the javascript files from the dialog window. Only javascripts marked with a checkmark will be linked; unchecked javascript files will be unlinked.</p>
 
   <h4 id="add-semantics">Add Semantics</h4>
 
